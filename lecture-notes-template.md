@@ -2,11 +2,11 @@
 
 | Field         | Value                                     |
 | ------------- | ----------------------------------------- |
-| Session Date  | 2026-07-20                                |
-| Group Code    | ALX5-DAT3-S3                              |
+| Session Date  | 2026-07-22                                |
+| Group Code    | nf-da-onl-eng-200726                              |
 | Session Code  | Python - S002                             |
 | Session Title | Git & GitHub & Python Virtual Environment |
-| Note-taker    | Waleed Mouhammed                          |
+| Note-taker    | Fruzsina Sari                          |
 
 ## Main Topics Discussed
 
